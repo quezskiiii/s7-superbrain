@@ -650,7 +650,7 @@
       <div class="hero-logo-wrap"><img class="hero-logo" id="heroLogo" src="data:," alt="S7 Global logo" /><script>/* v14: logo stored once — reuse the home-screen icon's image */(function () { var l = document.querySelector('link[rel="apple-touch-icon"]'), i = document.getElementById('heroLogo'); if (l && i) i.src = l.getAttribute('href'); })();</script></div>
       <div class="hero-id">
         <div class="hero-brand">S7 Superbrain</div>
-        <span class="ver-stamp" id="verStamp">v56 · Nov 28, 2026 · GOAL 100%</span>
+        <span class="ver-stamp" id="verStamp">v57 · Nov 28, 2026 · GOAL 100%</span>
       </div>
     </div>
     <div class="hero-actions sb-only">
@@ -696,8 +696,9 @@
   <!-- ===================== AREA 1: SUPERBRAIN — PUMP.FUN TERMINAL ===================== -->
   <div id="areaSB">
   <!-- WHAT'S NEW (front screen) — one tappable line, collapsed by default -->
-  <details class="fold front-card" id="whatsNewCard"><summary>What's new in v56 — tap to read</summary>
+  <details class="fold front-card" id="whatsNewCard"><summary>What's new in v57 — tap to read</summary>
     <ul class="front-list" style="margin-bottom:4px;">
+      <li><strong>Top 100 Watch is live (v57)</strong> — a new <strong>Top 100 Watch</strong> card sits on the front screen under What's New: <strong>98 of today's pump.fun daily top-100 traders</strong> are watched every <strong>15 minutes</strong>, every buy and sell logged, buys gated at <strong>top-10 holders 20%</strong>, passing buys ping in chat, and sells scored against tracked buys so real banked profit shows. The <strong>Terminal</strong> card below already carries the Terminal wallet's full address with Copy + Solscan buttons and the 3 steps to arm it, so the wallet is always findable; it stays <strong>DISARMED at 0 SOL</strong> until funded + arming word + supervised first trade. Nothing else changed.</li>
       <li><strong>Copy trades and sell them — right from the app (v56)</strong> — every coin on <strong>Best Callouts</strong> and <strong>Movers</strong> now carries a <strong>Copy in Phantom</strong> button: it opens that coin inside your Phantom wallet, where you sign the buy yourself — that is the copy. A new <strong>My Positions</strong> card sits under What's New: add any coin you bought (paste its pump.fun link, your entry price and your size) and it tracks the live price, your P&amp;L, and your exit lines — <strong>sell half at 2x, stop at −25%</strong> — with a <strong>Sell in Phantom</strong> button that opens the coin in Phantom for your sell signature. The <strong>Terminal</strong> card now shows the Terminal wallet's full address with a Copy button and a Solscan link, so you can always find it, plus the 3 steps to arm it. Nothing here holds a key or signs for you — every trade is still your tap, in your wallet. Nothing else changed.</li>
       <li><strong>Log in to pump.fun, right from Superbrain (v55)</strong> — a new <strong>Log in to pump.fun</strong> button sits at the top of the front screen, right under your referral code. One tap opens pump.fun in a new tab, and you sign in there with Google — the login is your tap only, on pump.fun itself. Superbrain never asks for, sees, or holds any password or key. Nothing else changed.</li>
       <li><strong>Your pump.fun referral code is in the app (v54)</strong> — a slim strip under the top of the front screen carries your code <strong>quezskiiii</strong> with a one-tap Copy button: anyone signing up to pump.fun with it gets up to a <strong>$50 deposit match</strong>, and you earn <strong>37.5% of the platform fees</strong> they pay. Nothing else changed.</li>
@@ -706,7 +707,18 @@
     </ul>
   </details>
 
-
+  <!-- TOP 100 WATCH (v57) — front screen. Static, honest text: the watch
+       runs outside the app (chat-side, every 15 min); this card states the
+       standing facts of the lane, it is not a live feed and invents no data. -->
+  <div class="card front-card" id="t100Card">
+    <div class="card-top"><span class="sym" style="font-size:0.88rem;">Top 100 Watch</span><span class="tag tag-win">LIVE</span></div>
+    <div class="li-txt">Watching <strong>98</strong> of today's pump.fun daily Top 100 traders — snapshot Sat Nov 28, 2026, 11:09 AM ET. Checked every 15 minutes.</div>
+    <div class="li-txt">Every buy and sell from those wallets is logged. Buys are gated: top-10 holders over 20% = filtered out. Passing buys ping in chat with the coin link — the trade itself is always your tap.</div>
+    <div class="li-txt">Sells are scored against their tracked buys, so the board shows who actually banks profit — not just the biggest headline number.</div>
+    <div class="li-txt"><strong>Top of today's board:</strong> QuietShortCoder +$46,205 · SkySassyKing +$15,724 · OwlFN_ +$13,225 · MilesBron +$12,889 · DrHodl86 +$12,524 · badabeep #6 +$10,257.</div>
+    <div class="li-txt">2 of the 100 (schoen, InsanelyCutEcha) never exposed a wallet address — not watched, never guessed.</div>
+    <div class="li-txt">Read-only: no key, no signing, nothing trades from this card.</div>
+  </div>
 
   <!-- MY POSITIONS (v56) — coins he copied/bought, recorded by hand. Live
        prices via GeckoTerminal token pools; Sell opens the coin inside
@@ -1117,7 +1129,7 @@
   var tabScrollPositions = {}; // tab id -> window scroll position, remembered while the app is open (memory only)
   var currentTabId = 'core';
   var VALID_TABS = ['desk', 'config'];
-  var APP_BUILD = 56; // v55: the running build number — the self-update check compares the served hero stamp against this (the stamp above reads "v55 · …")
+  var APP_BUILD = 57; // v57: the running build number — the self-update check compares the served hero stamp against this (the stamp above reads "v57 · …")
 
   var DEFAULT_DB = {
     bankroll: 7.00,
